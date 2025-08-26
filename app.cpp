@@ -3,7 +3,12 @@ using namespace std;
 
 int main()
 {
+    int x = 20, y = 30;
 cout << "Welcome To My App!" << endl;
 cout << "I am using git" << endl;
-    return 0;
+cout << x << "plus" << y << " is " << x+y << endl;
+    
+
+
+return 0;
 }
